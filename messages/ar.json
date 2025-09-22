@@ -1,0 +1,24 @@
+{
+  "navbarFooter": {
+    "home": "الرئيسية",
+    "blog": "المدونة",
+    "ourTeam": "فريقنا",
+    "ourPartners": "شركاؤنا",
+    "services": "خدماتنا",
+    "country": "الدولة",
+    "aboutUs": "من نحن",
+    "sections": "الاقسام",
+    "stores": "المتاجر",
+    "contact_us": "تواصل معنا",
+    "contactUs": "تواصل معنا"
+  },
+
+  "error": {
+    "pageNotFound": "الصفحة غير موجودة",
+    "pageNotFoundDesc": "عذراً، الصفحة التي تبحث عنها غير موجودة",
+    "backHome": "العودة للرئيسية",
+    "error": "حدث خطأ",
+    "errorDesc": "عذراً، حدث خطأ ما. يرجى المحاولة مرة أخرى",
+    "tryAgain": "حاول مرة أخرى"
+  }
+}
